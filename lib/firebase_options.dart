@@ -1,6 +1,6 @@
-
 import 'package:firebase_core/firebase_core.dart' show FirebaseOptions;
-import 'package:flutter/foundation.dart' show defaultTargetPlatform, kIsWeb, TargetPlatform;
+import 'package:flutter/foundation.dart'
+    show defaultTargetPlatform, kIsWeb, TargetPlatform;
 
 class DefaultFirebaseOptions {
   static FirebaseOptions get currentPlatform {
@@ -31,38 +31,36 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-       apiKey: "AIzaSyDOca4kCPZ0RAaKy2bZegThNKQjlOY732I",
-      authDomain: "susujoint-codevista.firebaseapp.com",
-      databaseURL:"https://susujoint-codevista.firebaseio.com",
-      projectId: "susujoint-codevista",
-      storageBucket: "susujoint-codevista.appspot.com",
-      messagingSenderId: "371208675328",
-      appId: "1:371208675328:web:9cec51e6f2a1a438d0f8e5",
-      measurementId: "G-SRNCHDRZNH"
-  );
+      apiKey: "",
+      authDomain: "",
+      projectId: "",
+      storageBucket: "",
+      messagingSenderId: "",
+      appId: "",
+      measurementId: "");
 
   static const FirebaseOptions android = FirebaseOptions(
-      apiKey: "AIzaSyD_8dcGK06JsKkQaaRHq1HmzSA-Y8GWr9w",
-      appId: "1:371208675328:android:89ec56e5a31e2852d0f8e5",
-      messagingSenderId: "371208675328",
-      projectId: "susujoint-codevista",
-      databaseURL:"https://susujoint-codevista.firebaseio.com",
-      storageBucket: "susujoint-codevista.appspot.com",
-
+    apiKey: "",
+    appId: "",
+    messagingSenderId: "",
+    projectId: "",
+    databaseURL:
+        "",
+    storageBucket: "",
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: "AIzaSyDOca4kCPZ0RAaKy2bZegThNKQjlOY732I",
-    authDomain: "susujoint-codevista.firebaseapp.com",
-    databaseURL:"https://susujoint-codevista.firebaseio.com",
-    projectId: "susujoint-codevista",
-    storageBucket: "susujoint-codevista.appspot.com",
-    messagingSenderId: "371208675328",
-    appId: "1:371208675328:ios:89ec56e5a31e2852d0f8e5",
-    androidClientId: '406099696497-17qn06u8a0dc717u8ul7s49ampk13lul.apps.googleusercontent.com',
-    iosClientId: '406099696497-584r3j0bb2to4prgnjj2nfn1or1pqqbg.apps.googleusercontent.com',
-    iosBundleId: 'io.flutter.plugins.firebase.analytics.example',
+    apiKey: "",
+    appId: "",
+    messagingSenderId: "",
+    projectId: "",
+    databaseURL:
+        "",
+    storageBucket: "",
+    androidClientId:
+        '',
+    iosClientId:
+        '',
+    iosBundleId: '',
   );
-
-
 }
