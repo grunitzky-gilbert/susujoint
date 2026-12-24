@@ -111,7 +111,7 @@ assets/
 
 Ensure your development environment has the following tools and credentials configured:
 
-- **Flutter SDK** compatible with Dart `>=3.1.0 <4.0.0`[cite: 3]
+- **Flutter SDK** compatible with Dart `>=3.1.0 <4.0.0`
 - **Firebase CLI & FlutterFire CLI** configured for the target Firebase project
 - **Paystack & Ad/Analytics Credentials:** Required API keys/IDs for Paystack, Google Mobile Ads, and Facebook App Events
 - **Platform SDKs:** Android Studio / Android SDK (and Xcode if building for iOS)
@@ -122,7 +122,7 @@ Ensure your development environment has the following tools and credentials conf
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/grunitzky-gilbert/susujoint.git
    cd susujoints
    ```
 
